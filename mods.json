@@ -1,0 +1,24 @@
+{
+	"format": 1,
+	"name": "Level's Mods",
+	"mods": [
+		{
+			"folder": "bot_overhaul",
+			"title": "Bot Overhaul",
+			"modes": [ "mp" ],
+			"author": "Level",
+			"icon": "ui_menu_ftue_welcome_mp_sm",
+			"desc": "Smarter, more human-like bots that play the objective. Pick their difficulty in the lobby. Only the host needs it.",
+			"link": "https://raw.githubusercontent.com/level-checker/BO4-Mods/main/Bot_Overhaul_6.0.zip"
+		},
+		{
+			"folder": "botfill",
+			"title": "BotFill",
+			"modes": [ "mp" ],
+			"author": "Level",
+			"icon": "ui_menu_ftue_welcome_mp_sm",
+			"desc": "Keeps your lobby filled with bots, they leave as players join. Made to go with Bot Overhaul. Only the host needs it.",
+			"link": "https://raw.githubusercontent.com/level-checker/BO4-Mods/main/BotFill_1.0.zip"
+		}
+	]
+}
