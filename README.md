@@ -7,7 +7,7 @@ Smarter, more human-like bots that play the objective in TDM, Kill Confirmed, Ha
 **From the game:** open Shield's Mod Manager, go to the SHIELD MODS tab and download Bot Overhaul
 
 **By hand:**
-1. Download `Bot_Overhaul_6.0.zip`
+1. Download `Bot_Overhaul_6.2.zip`
 2. Extract the `bot_overhaul` folder into `project-bo4\mods` in your BO4 game folder
 3. Start the game (or reload mods in-game)
 
