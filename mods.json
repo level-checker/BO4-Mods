@@ -8,7 +8,7 @@
 			"modes": [ "mp" ],
 			"author": "Level",
 			"icon": "https://raw.githubusercontent.com/level-checker/BO4-Mods/main/bot_overhaul.png",
-			"desc": "Smarter, more human-like bots that play the objective. Pick their difficulty in the lobby",
+			"desc": "Smarter, more human-like bots that play the objective. Change their settings in the MP Lobby",
 			"link": "https://raw.githubusercontent.com/level-checker/BO4-Mods/main/Bot_Overhaul_6.2.zip"
 		},
 		{
@@ -36,7 +36,7 @@
 			"modes": [ "mp", "zm" ],
 			"author": "Level",
 			"icon": "https://raw.githubusercontent.com/level-checker/BO4-Mods/main/xpbar.png",
-			"desc": "A thin bar with your rank progress along the edge of the screen, plus popups for the XP you earn. Change it in SETTINGS or with /xpbar in chat",
+			"desc": "A thin bar with your rank progress along the edge of the screen and popups for the XP you earn",
 			"link": "https://raw.githubusercontent.com/level-checker/BO4-Mods/main/XP_Bar_1.0.zip"
 		}
 	]
