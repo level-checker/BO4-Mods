@@ -54,7 +54,7 @@
 			"title": "Health Bars & Damage Numbers",
 			"modes": [ "zm" ],
 			"author": "Level",
-			"icon": "https://raw.githubusercontent.com/level-checker/BO4-Mods/main/health_bars_damage_numbers.png",
+			"icon": "https://raw.githubusercontent.com/level-checker/BO4-Mods/main/health_bars_damage_numbers_2.png",
 			"desc": "A health bar over the zombie you shoot or aim at and damage numbers for your hits. In co-op, the host needs it too",
 			"link": "https://raw.githubusercontent.com/level-checker/BO4-Mods/main/Health_Bars_Damage_Numbers_1.1.zip"
 		},
