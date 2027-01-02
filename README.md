@@ -27,6 +27,7 @@ Coming from an older version? You can delete the `bot_overhaul_menu` folder, the
 
 ## Optional: BotFill
 Keeps the host's Multiplayer lobby filled with bots. Pick the size with Lobby Fill in the BOT OVERHAUL settings (6v6 by default). For 6v6 and bigger, raise Lobby Size in Shield Options. 
+
 The bots also vote on maps, and the match starts by itself after the vote and timer is done. You can turn that off with Bot Vote & Match Start in the BOT OVERHAUL settings
 
 ## Notes
