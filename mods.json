@@ -36,7 +36,7 @@
 			"modes": [ "mp" ],
 			"author": "Level",
 			"icon": "https://raw.githubusercontent.com/level-checker/BO4-Mods/main/menu_theme.png",
-			"desc": "Gives the Multiplayer menus the Black Ops inspired look, best paired with HUD Customizer",
+			"desc": "Gives the Multiplayer menus a Black Ops inspired look, best paired with HUD Customizer",
 			"restart": true,
 			"link": "https://raw.githubusercontent.com/level-checker/BO4-Mods/main/Black_Ops_MP_Menu_Theme_1.0.zip"
 		},
