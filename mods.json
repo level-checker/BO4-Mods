@@ -9,7 +9,7 @@
 			"author": "Level",
 			"icon": "https://raw.githubusercontent.com/level-checker/BO4-Mods/main/bot_overhaul.png",
 			"desc": "Smarter, more human-like bots that play the objective. Change their settings in the MP Lobby",
-			"link": "https://raw.githubusercontent.com/level-checker/BO4-Mods/main/Bot_Overhaul_6.2.zip"
+			"link": "https://raw.githubusercontent.com/level-checker/BO4-Mods/main/Bot_Overhaul_6.3.zip"
 		},
 		{
 			"folder": "botfill",
@@ -18,7 +18,7 @@
 			"author": "Level",
 			"icon": "https://raw.githubusercontent.com/level-checker/BO4-Mods/main/botfill.png",
 			"desc": "Keeps your lobby filled with bots, they leave as players join. Made to go with Bot Overhaul",
-			"link": "https://raw.githubusercontent.com/level-checker/BO4-Mods/main/BotFill_1.0.zip"
+			"link": "https://raw.githubusercontent.com/level-checker/BO4-Mods/main/BotFill_1.1.zip"
 		},
 		{
 			"folder": "hud_layout",
