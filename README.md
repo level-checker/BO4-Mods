@@ -26,9 +26,8 @@ Coming from an older version? You can delete the `bot_overhaul_menu` folder, the
 - Low, Medium, High: bots work toward one random scorestreak at a time and keep their progress when they die. On High they pay the same score as you, on Low and Medium they pay more
 
 ## Optional: BotFill
-Keeps the host's Multiplayer lobby filled with bots up to 6v6 if you have the Lobby Size adjusted in Shield Options. Bots leave as players join. It's its own download, in the Mod Manager or as `BotFill_1.0.zip`. Without it, add bots to your lobby like you normally would with Add Bot
-
-The bots also vote on the map, and the match starts by itself after the vote. You can turn that off with Bot Vote & Match Start in the BOT OVERHAUL settings
+Keeps the host's Multiplayer lobby filled with bots. Pick the size with Lobby Fill in the BOT OVERHAUL settings (6v6 by default). For 6v6 and bigger, raise Lobby Size in Shield Options. 
+The bots also vote on maps, and the match starts by itself after the vote and timer is done. You can turn that off with Bot Vote & Match Start in the BOT OVERHAUL settings
 
 ## Notes
 Only the host needs this. The bots and their difficulty come from whoever is hosting, and work for everyone in that match
